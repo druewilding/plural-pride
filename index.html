@@ -21,7 +21,7 @@
       flex-wrap: wrap;
       gap: 40px;
       justify-content: center;
-      max-width: 1200px;
+      max-width: 800px;
       margin: 0 auto;
     }
     
@@ -77,10 +77,161 @@
     .bg-pink { background: #ec4899; }
     .bg-teal { background: #14b8a6; }
     .bg-gray { background: #4a4a4a; }
+    
+    .info {
+      max-width: 800px;
+      margin: 0 auto 40px;
+      padding: 20px;
+      background: #2a2a2a;
+      border-radius: 8px;
+      line-height: 1.6;
+      color: #d0d0d0;
+    }
+    
+    .info p {
+      margin: 0 0 15px 0;
+    }
+    
+    .info p:last-child {
+      margin-bottom: 0;
+    }
+    
+    .downloads {
+      max-width: 800px;
+      margin: 0 auto 60px;
+      padding: 20px;
+      background: #2a2a2a;
+      border-radius: 8px;
+    }
+    
+    .downloads h2 {
+      color: #e5e5e5;
+      margin: 0 0 20px 0;
+      font-size: 24px;
+      text-align: center;
+    }
+    
+    .download-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+    
+    .download-link {
+      display: block;
+      padding: 15px;
+      background: #3a3a3a;
+      border-radius: 6px;
+      text-decoration: none;
+      color: #e5e5e5;
+      text-align: center;
+      transition: all 0.2s;
+      border: 2px solid transparent;
+    }
+    
+    .download-link:hover {
+      background: #4a4a4a;
+      border-color: #5a5a5a;
+      transform: translateY(-2px);
+    }
+    
+    .download-link .preview {
+      width: 80px;
+      height: 80px;
+      margin: 0 auto 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 4px;
+    }
+    
+    .download-link .preview img {
+      max-width: 60px;
+      max-height: 60px;
+    }
+    
+    .download-link .preview.bg-white {
+      background: white;
+    }
+    
+    .download-link .preview.bg-black {
+      background: black;
+    }
+    
+    .download-link .preview.bg-checkerboard {
+      background-image: 
+        linear-gradient(45deg, #555 25%, transparent 25%),
+        linear-gradient(-45deg, #555 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #555 75%),
+        linear-gradient(-45deg, transparent 75%, #555 75%);
+      background-size: 20px 20px;
+      background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+    }
+    
+    .download-link .format {
+      font-weight: bold;
+      color: #3b82f6;
+      display: block;
+      margin-bottom: 5px;
+    }
+    
+    .download-link .description {
+      font-size: 14px;
+      color: #a0a0a0;
+    }
   </style>
 </head>
 <body>
   <h1>Plural Pride Logo</h1>
+  
+  <div class="info">
+    <p>This plural pride symbol was created in October 2011 by Tracee of ouregaiya and/or Iris of Astraea, likely for the Plural Activism group on Yahoo. Ouregaiya originally created the image and shared it widely via email and Livejournal. Astraea then made minor edits with slightly different typography and circles rather than ovals, posting it a few days later.</p>
+    
+    <p>This design is copyright-free and has no registration or trademark. It is free and open to the public for use by all pluralfolk. You may personalize it with words, colors, etc., but the symbol should remain the same.</p>
+  </div>
+  
+  <div class="downloads">
+    <h2>Download Files</h2>
+    <div class="download-grid">
+      <a href="plural-pride.svg" download class="download-link">
+        <div class="preview bg-checkerboard">
+          <img src="plural-pride.svg" alt="Logo preview">
+        </div>
+        <span class="format">SVG</span>
+        <span class="description">Vector (scalable)</span>
+      </a>
+      <a href="plural-pride-black-on-transparent.png" download class="download-link">
+        <div class="preview bg-checkerboard">
+          <img src="plural-pride-black-on-transparent.png" alt="Logo preview">
+        </div>
+        <span class="format">PNG</span>
+        <span class="description">Black on transparent</span>
+      </a>
+      <a href="plural-pride-white-on-transparent.png" download class="download-link">
+        <div class="preview bg-checkerboard">
+          <img src="plural-pride-white-on-transparent.png" alt="Logo preview">
+        </div>
+        <span class="format">PNG</span>
+        <span class="description">White on transparent</span>
+      </a>
+      <a href="plural-pride-black-on-white.png" download class="download-link">
+        <div class="preview bg-white">
+          <img src="plural-pride-black-on-white.png" alt="Logo preview">
+        </div>
+        <span class="format">PNG</span>
+        <span class="description">Black on white</span>
+      </a>
+      <a href="plural-pride-white-on-black.png" download class="download-link">
+        <div class="preview bg-black">
+          <img src="plural-pride-white-on-black.png" alt="Logo preview">
+        </div>
+        <span class="format">PNG</span>
+        <span class="description">White on black</span>
+      </a>
+    </div>
+  </div>
+  
+  <h1 style="margin-top: 80px;">SVG Usage</h1>
   
   <div class="container">
     <!-- Different sizes in black -->
@@ -306,6 +457,166 @@
         </svg>
       </div>
       <span>Medium - Gray (Black)</span>
+    </div>
+  </div>
+  
+  <h1 style="margin-top: 80px;">Experimental Pride Gradients</h1>
+  
+  <div class="container">
+    <!-- Rainbow Pride -->
+    <div class="logo-item">
+      <svg class="medium" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+        <defs>
+          <linearGradient id="rainbow" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" style="stop-color:#e40303;stop-opacity:1" />
+            <stop offset="16.67%" style="stop-color:#ff8c00;stop-opacity:1" />
+            <stop offset="33.33%" style="stop-color:#ffed00;stop-opacity:1" />
+            <stop offset="50%" style="stop-color:#008026;stop-opacity:1" />
+            <stop offset="66.67%" style="stop-color:#24408e;stop-opacity:1" />
+            <stop offset="83.33%" style="stop-color:#732982;stop-opacity:1" />
+          </linearGradient>
+        </defs>
+        <circle cx="100" cy="65"  r="60" stroke="url(#rainbow)" stroke-width="9"/>
+        <circle cx="135" cy="100" r="60" stroke="url(#rainbow)" stroke-width="9"/>
+        <circle cx="100" cy="135" r="60" stroke="url(#rainbow)" stroke-width="9"/>
+        <circle cx="65"  cy="100" r="60" stroke="url(#rainbow)" stroke-width="9"/>
+      </svg>
+      <span>Rainbow Pride</span>
+    </div>
+    
+    <!-- Trans Pride -->
+    <div class="logo-item">
+      <svg class="medium" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+        <defs>
+          <linearGradient id="trans" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" style="stop-color:#5BCEFA;stop-opacity:1" />
+            <stop offset="25%" style="stop-color:#F5A9B8;stop-opacity:1" />
+            <stop offset="50%" style="stop-color:#FFFFFF;stop-opacity:1" />
+            <stop offset="75%" style="stop-color:#F5A9B8;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#5BCEFA;stop-opacity:1" />
+          </linearGradient>
+        </defs>
+        <circle cx="100" cy="65"  r="60" stroke="url(#trans)" stroke-width="9"/>
+        <circle cx="135" cy="100" r="60" stroke="url(#trans)" stroke-width="9"/>
+        <circle cx="100" cy="135" r="60" stroke="url(#trans)" stroke-width="9"/>
+        <circle cx="65"  cy="100" r="60" stroke="url(#trans)" stroke-width="9"/>
+      </svg>
+      <span>Trans Pride</span>
+    </div>
+    
+    <!-- Bi Pride -->
+    <div class="logo-item">
+      <svg class="medium" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+        <defs>
+          <linearGradient id="bi" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" style="stop-color:#D60270;stop-opacity:1" />
+            <stop offset="40%" style="stop-color:#9B4F96;stop-opacity:1" />
+            <stop offset="60%" style="stop-color:#9B4F96;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#0038A8;stop-opacity:1" />
+          </linearGradient>
+        </defs>
+        <circle cx="100" cy="65"  r="60" stroke="url(#bi)" stroke-width="9"/>
+        <circle cx="135" cy="100" r="60" stroke="url(#bi)" stroke-width="9"/>
+        <circle cx="100" cy="135" r="60" stroke="url(#bi)" stroke-width="9"/>
+        <circle cx="65"  cy="100" r="60" stroke="url(#bi)" stroke-width="9"/>
+      </svg>
+      <span>Bi Pride</span>
+    </div>
+    
+    <!-- Pan Pride -->
+    <div class="logo-item">
+      <svg class="medium" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+        <defs>
+          <linearGradient id="pan" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" style="stop-color:#FF218C;stop-opacity:1" />
+            <stop offset="33.33%" style="stop-color:#FFD800;stop-opacity:1" />
+            <stop offset="66.67%" style="stop-color:#21B1FF;stop-opacity:1" />
+          </linearGradient>
+        </defs>
+        <circle cx="100" cy="65"  r="60" stroke="url(#pan)" stroke-width="9"/>
+        <circle cx="135" cy="100" r="60" stroke="url(#pan)" stroke-width="9"/>
+        <circle cx="100" cy="135" r="60" stroke="url(#pan)" stroke-width="9"/>
+        <circle cx="65"  cy="100" r="60" stroke="url(#pan)" stroke-width="9"/>
+      </svg>
+      <span>Pan Pride</span>
+    </div>
+    
+    <!-- Ace Pride -->
+    <div class="logo-item">
+      <svg class="medium" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+        <defs>
+          <linearGradient id="ace" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" style="stop-color:#000000;stop-opacity:1" />
+            <stop offset="25%" style="stop-color:#A3A3A3;stop-opacity:1" />
+            <stop offset="50%" style="stop-color:#FFFFFF;stop-opacity:1" />
+            <stop offset="75%" style="stop-color:#800080;stop-opacity:1" />
+          </linearGradient>
+        </defs>
+        <circle cx="100" cy="65"  r="60" stroke="url(#ace)" stroke-width="9"/>
+        <circle cx="135" cy="100" r="60" stroke="url(#ace)" stroke-width="9"/>
+        <circle cx="100" cy="135" r="60" stroke="url(#ace)" stroke-width="9"/>
+        <circle cx="65"  cy="100" r="60" stroke="url(#ace)" stroke-width="9"/>
+      </svg>
+      <span>Ace Pride</span>
+    </div>
+    
+    <!-- Lesbian Pride -->
+    <div class="logo-item">
+      <svg class="medium" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+        <defs>
+          <linearGradient id="lesbian" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" style="stop-color:#D62900;stop-opacity:1" />
+            <stop offset="20%" style="stop-color:#FF9B55;stop-opacity:1" />
+            <stop offset="40%" style="stop-color:#FFFFFF;stop-opacity:1" />
+            <stop offset="60%" style="stop-color:#D461A6;stop-opacity:1" />
+            <stop offset="80%" style="stop-color:#A50062;stop-opacity:1" />
+          </linearGradient>
+        </defs>
+        <circle cx="100" cy="65"  r="60" stroke="url(#lesbian)" stroke-width="9"/>
+        <circle cx="135" cy="100" r="60" stroke="url(#lesbian)" stroke-width="9"/>
+        <circle cx="100" cy="135" r="60" stroke="url(#lesbian)" stroke-width="9"/>
+        <circle cx="65"  cy="100" r="60" stroke="url(#lesbian)" stroke-width="9"/>
+      </svg>
+      <span>Lesbian Pride</span>
+    </div>
+    
+    <!-- Non-binary Pride -->
+    <div class="logo-item">
+      <svg class="medium" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+        <defs>
+          <linearGradient id="nonbinary" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" style="stop-color:#FCF434;stop-opacity:1" />
+            <stop offset="25%" style="stop-color:#FFFFFF;stop-opacity:1" />
+            <stop offset="50%" style="stop-color:#9C59D1;stop-opacity:1" />
+            <stop offset="75%" style="stop-color:#2C2C2C;stop-opacity:1" />
+          </linearGradient>
+        </defs>
+        <circle cx="100" cy="65"  r="60" stroke="url(#nonbinary)" stroke-width="9"/>
+        <circle cx="135" cy="100" r="60" stroke="url(#nonbinary)" stroke-width="9"/>
+        <circle cx="100" cy="135" r="60" stroke="url(#nonbinary)" stroke-width="9"/>
+        <circle cx="65"  cy="100" r="60" stroke="url(#nonbinary)" stroke-width="9"/>
+      </svg>
+      <span>Non-binary Pride</span>
+    </div>
+    
+    <!-- Genderfluid Pride -->
+    <div class="logo-item">
+      <svg class="medium" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+        <defs>
+          <linearGradient id="genderfluid" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" style="stop-color:#FF76A4;stop-opacity:1" />
+            <stop offset="20%" style="stop-color:#FFFFFF;stop-opacity:1" />
+            <stop offset="40%" style="stop-color:#C011D7;stop-opacity:1" />
+            <stop offset="60%" style="stop-color:#000000;stop-opacity:1" />
+            <stop offset="80%" style="stop-color:#2F3CBE;stop-opacity:1" />
+          </linearGradient>
+        </defs>
+        <circle cx="100" cy="65"  r="60" stroke="url(#genderfluid)" stroke-width="9"/>
+        <circle cx="135" cy="100" r="60" stroke="url(#genderfluid)" stroke-width="9"/>
+        <circle cx="100" cy="135" r="60" stroke="url(#genderfluid)" stroke-width="9"/>
+        <circle cx="65"  cy="100" r="60" stroke="url(#genderfluid)" stroke-width="9"/>
+      </svg>
+      <span>Genderfluid Pride</span>
     </div>
   </div>
 </body>
