@@ -1,12 +1,12 @@
-# Plural Pride Logo
+# Plural Pride Symbol
 
-![Plural Pride Logo](plural-pride.svg)
+![Plural Pride Symbol](plural-pride.svg)
 
 The plural pride symbol, originally created in October 2011 by Tracee of ouregaiya and/or Iris of Astraea. This design is copyright-free, with no registration or trademark, free and open for use by all pluralfolk.
 
-This repo provides the logo in SVG and PNG formats in various color combinations (black/white, transparent backgrounds).
+This repo provides the symbol in SVG and PNG formats in various colour combinations (black/white, transparent backgrounds).
 
-[View the showcase page →](https://www.druewilding.com/plural-pride-logo/)
+[View the showcase page →](https://www.druewilding.com/plural-pride/)
 
 ## Running it locally
 
