@@ -1,6 +1,6 @@
 # Plural Pride Symbol
 
-![Plural Pride Symbol](plural-pride.svg)
+![The plural pride symbol, four overlapping purple circles, beside the words Plural Pride Symbol](og-image.png)
 
 The plural pride symbol, originally created in October 2011 by Tracee of ouregaiya and/or Iris of Astraea. This design is copyright-free, with no registration or trademark, free and open for use by all pluralfolk.
 
