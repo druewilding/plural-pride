@@ -6,16 +6,24 @@
   "bugs": {
     "url": "https://github.com/druewilding/plural-pride/issues"
   },
+  "license": "ISC",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/druewilding/plural-pride.git"
   },
-  "license": "ISC",
-  "private": true,
+  "type": "module",
   "scripts": {
-    "dev": "serve . -l 8076 --no-clipboard"
+    "dev": "serve . -l 8076 --no-clipboard",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint --fix",
+    "lint:check": "eslint",
+    "package:lint": "npx npm-package-json-lint ."
   },
   "devDependencies": {
+    "eslint-config-plus-prettier": "6.0.1",
     "serve": "14.2.8"
-  }
+  },
+  "private": true,
+  "prettier": "eslint-config-plus-prettier/prettier"
 }

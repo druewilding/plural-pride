@@ -16,3 +16,13 @@ npm run dev
 ```
 
 Then open http://localhost:8076.
+
+Before committing, check the code with:
+
+```sh
+npm run lint:check
+npm run format:check
+npm run package:lint
+```
+
+`npm run lint` and `npm run format` fix what they can.
