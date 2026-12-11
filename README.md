@@ -4,9 +4,9 @@
 
 The plural pride symbol, originally created in October 2011 by Tracee of ouregaiya and/or Iris of Astraea. This design is copyright-free, with no registration or trademark, free and open for use by all pluralfolk.
 
-This repo provides the symbol in SVG and PNG formats in various colour combinations (black/white, transparent backgrounds).
+This repo has the symbol as an SVG, a favicon SVG that turns white in dark mode, and PNGs in black and white, on transparent or solid backgrounds.
 
-[View the showcase page →](https://www.druewilding.com/plural-pride/)
+[The page](https://www.druewilding.com/plural-pride/) explains how to use it, and lets you make it in your own colour. It uses [klods-css](https://www.druewilding.com/klods/).
 
 ## Running it locally
 
