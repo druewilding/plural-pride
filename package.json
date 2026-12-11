@@ -1,0 +1,21 @@
+{
+  "name": "plural-pride-logo",
+  "version": "1.0.0",
+  "description": "The plural pride symbol in SVG and PNG, with a page to show it off.",
+  "homepage": "https://github.com/druewilding/plural-pride-logo#readme",
+  "bugs": {
+    "url": "https://github.com/druewilding/plural-pride-logo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/druewilding/plural-pride-logo.git"
+  },
+  "license": "ISC",
+  "private": true,
+  "scripts": {
+    "dev": "serve . -l 8076 --no-clipboard"
+  },
+  "devDependencies": {
+    "serve": "14.2.8"
+  }
+}
