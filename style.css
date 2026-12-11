@@ -1,0 +1,217 @@
+/* The symbol, from the <symbol> at the top of the page */
+.symbol {
+  display: block;
+  stroke: currentColor;
+  overflow: visible;
+}
+
+.symbol--inline {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+}
+
+/* Spacing in a stack comes from its gap, not from margins */
+.klods-stack > * {
+  margin-block: 0;
+}
+
+/* --- Top --- */
+
+.hero {
+  align-items: center;
+  padding-block: var(--klods-space-6);
+}
+
+.hero__symbol {
+  width: 10rem;
+  height: 10rem;
+  color: var(--klods-color-accent);
+}
+
+.hero h1 {
+  font-size: var(--klods-font-size-3xl);
+}
+
+.hero__nav {
+  justify-content: center;
+}
+
+/* --- Downloads --- */
+
+.downloads {
+  --klods-grid-min: 7.5rem;
+}
+
+.download {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  color: inherit;
+  text-decoration: none;
+  transition:
+    transform var(--klods-transition),
+    box-shadow var(--klods-transition);
+}
+
+.download:hover,
+.download:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: var(--klods-shadow-md);
+}
+
+.download .klods-card__body {
+  display: flex;
+  flex-direction: column;
+}
+
+.download__preview {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  padding: var(--klods-space-3);
+  border-bottom: 1px solid var(--klods-color-border);
+}
+
+.download__preview img {
+  width: 100%;
+  height: 100%;
+}
+
+/* A checkerboard, to show where a picture is see-through */
+.download__preview--checks,
+.download__preview--dark-checks {
+  --check: #e5e5e5;
+  background: repeating-conic-gradient(var(--check) 0 25%, #fff 0 50%) 0 0 / 1rem 1rem;
+}
+
+.download__preview--dark-checks {
+  background: repeating-conic-gradient(#3a3a3a 0 25%, #222 0 50%) 0 0 / 1rem 1rem;
+}
+
+/* --- Make it your colour --- */
+
+.maker {
+  display: grid;
+  grid-template-columns: 12rem 1fr;
+  gap: var(--klods-space-5);
+  align-items: start;
+}
+
+@media (max-width: 36rem) {
+  .maker {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+}
+
+.maker__preview {
+  width: 12rem;
+  aspect-ratio: 1;
+  border-radius: var(--klods-radius-md);
+}
+
+.maker__preview svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.maker__controls {
+  width: 100%;
+}
+
+/* --- How to use it --- */
+
+.code {
+  position: relative;
+}
+
+/* Long lines wrap, and stay clear of the copy button */
+.code pre {
+  padding-right: 5.5rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 36rem) {
+  .code pre {
+    padding-top: 3rem;
+    padding-right: var(--klods-space-4);
+  }
+}
+
+.code__copy {
+  position: absolute;
+  top: var(--klods-space-2);
+  right: var(--klods-space-2);
+}
+
+.example-line {
+  display: block;
+  margin-top: var(--klods-space-2);
+  font-size: var(--klods-font-size-xl);
+  color: var(--klods-color-accent);
+}
+
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 4.5rem;
+  height: 4.5rem;
+  padding: 0.9rem;
+  border-radius: 50%;
+  background: var(--bg);
+}
+
+.avatar .symbol {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+}
+
+.masked {
+  display: inline-block;
+  width: 4rem;
+  height: 4rem;
+  mask: url("plural-pride.svg") center / contain no-repeat;
+}
+
+.prides {
+  --klods-grid-min: 9rem;
+}
+
+.pride,
+.sizes figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--klods-space-2);
+  margin: 0;
+}
+
+.pride {
+  padding: var(--klods-space-4);
+  border-radius: var(--klods-radius-md);
+  background: #2a2a2a;
+  color: #e5e5e5;
+}
+
+.pride .symbol {
+  width: 5rem;
+  height: 5rem;
+}
+
+figcaption {
+  font-size: var(--klods-font-size-sm);
+  color: var(--klods-color-muted);
+}
+
+.pride figcaption {
+  color: inherit;
+}
+
+.sizes {
+  align-items: end;
+}

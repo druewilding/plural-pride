@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" stroke="#000" stroke-width="9">
+  <!-- Black, or white when the computer is set to dark mode -->
+  <style>
+    @media (prefers-color-scheme: dark) {
+      svg {
+        stroke: #fff;
+      }
+    }
+  </style>
+  <circle cx="100" cy="65" r="60" />
+  <circle cx="135" cy="100" r="60" />
+  <circle cx="100" cy="135" r="60" />
+  <circle cx="65" cy="100" r="60" />
+</svg>

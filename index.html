@@ -3,693 +3,425 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="The plural pride symbol, free for all pluralfolk: download it, colour it, and put it on your website or profile."
+    />
     <title>Plural Pride Symbol</title>
-    <link rel="icon" type="image/svg+xml" href="plural-pride.svg" />
-    <style>
-      body {
-        font-family:
-          system-ui,
-          -apple-system,
-          sans-serif;
-        padding: 40px;
-        background: #1a1a1a;
-      }
-
-      h1 {
-        text-align: center;
-        color: #e5e5e5;
-      }
-
-      .container {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 40px;
-        justify-content: center;
-        max-width: 800px;
-        margin: 0 auto;
-      }
-
-      .symbol-item {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 10px;
-        padding: 20px;
-        background: #2a2a2a;
-        border-radius: 8px;
-        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
-      }
-
-      .symbol-item span {
-        font-size: 14px;
-        color: #a0a0a0;
-      }
-
-      .small {
-        width: 50px;
-        height: 50px;
-      }
-      .medium {
-        width: 100px;
-        height: 100px;
-      }
-      .large {
-        width: 150px;
-        height: 150px;
-      }
-      .xlarge {
-        width: 200px;
-        height: 200px;
-      }
-
-      .color-white {
-        color: #f3efef;
-      }
-      .color-black {
-        color: #1a1a1a;
-      }
-      .color-blue {
-        color: #3b82f6;
-      }
-      .color-purple {
-        color: #a855f7;
-      }
-      .color-green {
-        color: #10b981;
-      }
-      .color-red {
-        color: #ef4444;
-      }
-      .color-orange {
-        color: #f97316;
-      }
-      .color-pink {
-        color: #ec4899;
-      }
-      .color-teal {
-        color: #14b8a6;
-      }
-
-      .avatar {
-        border-radius: 50%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        padding: 20px;
-        border: 2px solid rgba(255, 255, 255, 0.2);
-      }
-
-      .avatar.small {
-        width: 50px;
-        height: 50px;
-        padding: 10px;
-      }
-      .avatar.medium {
-        width: 100px;
-        height: 100px;
-        padding: 20px;
-      }
-      .avatar.large {
-        width: 150px;
-        height: 150px;
-        padding: 30px;
-      }
-
-      .bg-blue {
-        background: #3b82f6;
-      }
-      .bg-purple {
-        background: #a855f7;
-      }
-      .bg-green {
-        background: #10b981;
-      }
-      .bg-red {
-        background: #ef4444;
-      }
-      .bg-orange {
-        background: #f97316;
-      }
-      .bg-pink {
-        background: #ec4899;
-      }
-      .bg-teal {
-        background: #14b8a6;
-      }
-      .bg-gray {
-        background: #4a4a4a;
-      }
-
-      .info {
-        max-width: 800px;
-        margin: 0 auto 40px;
-        padding: 20px;
-        background: #2a2a2a;
-        border-radius: 8px;
-        line-height: 1.6;
-        color: #d0d0d0;
-      }
-
-      .info p {
-        margin: 0 0 15px 0;
-      }
-
-      .info p:last-child {
-        margin-bottom: 0;
-      }
-
-      .downloads {
-        max-width: 800px;
-        margin: 0 auto 60px;
-        padding: 20px;
-        background: #2a2a2a;
-        border-radius: 8px;
-      }
-
-      .downloads h2 {
-        color: #e5e5e5;
-        margin: 0 0 20px 0;
-        font-size: 24px;
-        text-align: center;
-      }
-
-      .download-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-        gap: 15px;
-      }
-
-      .download-link {
-        display: block;
-        padding: 15px;
-        background: #3a3a3a;
-        border-radius: 6px;
-        text-decoration: none;
-        color: #e5e5e5;
-        text-align: center;
-        transition: all 0.2s;
-        border: 2px solid transparent;
-      }
-
-      .download-link:hover {
-        background: #4a4a4a;
-        border-color: #5a5a5a;
-        transform: translateY(-2px);
-      }
-
-      .download-link .preview {
-        width: 80px;
-        height: 80px;
-        margin: 0 auto 10px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        border-radius: 4px;
-      }
-
-      .download-link .preview img {
-        max-width: 60px;
-        max-height: 60px;
-      }
-
-      .download-link .preview.bg-white {
-        background: white;
-      }
-
-      .download-link .preview.bg-black {
-        background: black;
-      }
-
-      .download-link .preview.bg-checkerboard {
-        background-image:
-          linear-gradient(45deg, #555 25%, transparent 25%), linear-gradient(-45deg, #555 25%, transparent 25%),
-          linear-gradient(45deg, transparent 75%, #555 75%), linear-gradient(-45deg, transparent 75%, #555 75%);
-        background-size: 20px 20px;
-        background-position:
-          0 0,
-          0 10px,
-          10px -10px,
-          -10px 0px;
-      }
-
-      .download-link .format {
-        font-weight: bold;
-        color: #3b82f6;
-        display: block;
-        margin-bottom: 5px;
-      }
-
-      .download-link .description {
-        font-size: 14px;
-        color: #a0a0a0;
-      }
-    </style>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/klods-css@2/dist/klods.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" type="module"></script>
   </head>
+
   <body>
-    <h1>Plural Pride Symbol</h1>
+    <!-- The symbol, drawn once and reused with <use>. It takes the stroke of
+         the <use>, which is the text colour unless a gradient is given. -->
+    <svg hidden>
+      <symbol id="symbol" viewBox="0 0 200 200" fill="none" stroke-width="9">
+        <circle cx="100" cy="65" r="60" />
+        <circle cx="135" cy="100" r="60" />
+        <circle cx="100" cy="135" r="60" />
+        <circle cx="65" cy="100" r="60" />
+      </symbol>
+      <linearGradient id="rainbow" x2="0" y2="1">
+        <stop offset="0%" stop-color="#e40303" />
+        <stop offset="16.67%" stop-color="#ff8c00" />
+        <stop offset="33.33%" stop-color="#ffed00" />
+        <stop offset="50%" stop-color="#008026" />
+        <stop offset="66.67%" stop-color="#24408e" />
+        <stop offset="83.33%" stop-color="#732982" />
+      </linearGradient>
+      <linearGradient id="trans" x2="0" y2="1">
+        <stop offset="0%" stop-color="#5bcefa" />
+        <stop offset="25%" stop-color="#f5a9b8" />
+        <stop offset="50%" stop-color="#ffffff" />
+        <stop offset="75%" stop-color="#f5a9b8" />
+        <stop offset="100%" stop-color="#5bcefa" />
+      </linearGradient>
+      <linearGradient id="bi" x2="0" y2="1">
+        <stop offset="0%" stop-color="#d60270" />
+        <stop offset="40%" stop-color="#9b4f96" />
+        <stop offset="60%" stop-color="#9b4f96" />
+        <stop offset="100%" stop-color="#0038a8" />
+      </linearGradient>
+      <linearGradient id="pan" x2="0" y2="1">
+        <stop offset="0%" stop-color="#ff218c" />
+        <stop offset="33.33%" stop-color="#ffd800" />
+        <stop offset="66.67%" stop-color="#21b1ff" />
+      </linearGradient>
+      <linearGradient id="ace" x2="0" y2="1">
+        <stop offset="0%" stop-color="#000000" />
+        <stop offset="25%" stop-color="#a3a3a3" />
+        <stop offset="50%" stop-color="#ffffff" />
+        <stop offset="75%" stop-color="#800080" />
+      </linearGradient>
+      <linearGradient id="lesbian" x2="0" y2="1">
+        <stop offset="0%" stop-color="#d62900" />
+        <stop offset="20%" stop-color="#ff9b55" />
+        <stop offset="40%" stop-color="#ffffff" />
+        <stop offset="60%" stop-color="#d461a6" />
+        <stop offset="80%" stop-color="#a50062" />
+      </linearGradient>
+      <linearGradient id="nonbinary" x2="0" y2="1">
+        <stop offset="0%" stop-color="#fcf434" />
+        <stop offset="25%" stop-color="#ffffff" />
+        <stop offset="50%" stop-color="#9c59d1" />
+        <stop offset="75%" stop-color="#2c2c2c" />
+      </linearGradient>
+      <linearGradient id="genderfluid" x2="0" y2="1">
+        <stop offset="0%" stop-color="#ff76a4" />
+        <stop offset="20%" stop-color="#ffffff" />
+        <stop offset="40%" stop-color="#c011d7" />
+        <stop offset="60%" stop-color="#000000" />
+        <stop offset="80%" stop-color="#2f3cbe" />
+      </linearGradient>
+    </svg>
 
-    <div class="info">
-      <p>
-        This plural pride symbol was created in October 2011 by Tracee of ouregaiya and/or Iris of Astraea, likely for
-        the Plural Activism group on Yahoo. Ouregaiya originally created the image and shared it widely via email and
-        Livejournal. Astraea then made minor edits with slightly different typography and circles rather than ovals,
-        posting it a few days later.
-      </p>
+    <div class="klods-page">
+      <main class="klods-content klods-content--narrow">
+        <header class="hero klods-stack klods-stack--gap-3 klods-text-center">
+          <svg class="symbol hero__symbol" role="img" aria-label="The plural pride symbol">
+            <use href="#symbol" />
+          </svg>
+          <h1>Plural Pride Symbol</h1>
+          <p class="klods-lead">Four overlapping circles, free for all pluralfolk to use.</p>
+          <nav class="klods-cluster klods-cluster--gap-2 hero__nav" aria-label="On this page">
+            <a class="klods-button" href="#download">Download</a>
+            <a class="klods-button" href="#colour">Make it your colour</a>
+            <a class="klods-button" href="#how-to-use">How to use it</a>
+          </nav>
+        </header>
 
-      <p>
-        This design is copyright-free and has no registration or trademark. It is free and open to the public for use by
-        all pluralfolk. You may personalize it with words, colors, etc., but the symbol should remain the same.
-      </p>
-    </div>
+        <section class="klods-section klods-prose" id="about">
+          <h2>About the symbol</h2>
+          <p>
+            The plural pride symbol was created in October 2011 by Tracee of ouregaiya and/or Iris of Astraea, likely
+            for the Plural Activism group on Yahoo. Ouregaiya created the image and shared it widely by email and on
+            LiveJournal. Astraea then made small changes, with slightly different lettering and circles rather than
+            ovals, and posted it a few days later.
+          </p>
+          <p>
+            The design is copyright-free, with no registration or trademark. It’s free and open for all pluralfolk to
+            use. You may personalise it with words, colours and so on, but the symbol itself should stay the same.
+          </p>
+        </section>
 
-    <div class="downloads">
-      <h2>Download Files</h2>
-      <div class="download-grid">
-        <a href="plural-pride.svg" download class="download-link">
-          <div class="preview bg-checkerboard">
-            <img src="plural-pride.svg" alt="Symbol preview" />
+        <section class="klods-section klods-stack klods-stack--gap-4" id="download">
+          <h2>Download</h2>
+          <p>
+            The SVG is the symbol itself, and stays sharp at any size. The PNGs are 400 × 400 pixels, for places that
+            don’t take SVG files.
+          </p>
+          <div class="klods-grid klods-grid--fit downloads">
+            <a class="klods-card download" href="plural-pride.svg" download>
+              <span class="download__preview download__preview--checks">
+                <img src="plural-pride.svg" alt="" />
+              </span>
+              <span class="klods-card__body">
+                <strong>SVG</strong>
+                <span class="klods-muted">Vector, any size</span>
+              </span>
+            </a>
+            <a class="klods-card download" href="plural-pride-black-on-transparent.png" download>
+              <span class="download__preview download__preview--checks">
+                <img src="plural-pride-black-on-transparent.png" alt="" />
+              </span>
+              <span class="klods-card__body">
+                <strong>PNG</strong>
+                <span class="klods-muted">Black on transparent</span>
+              </span>
+            </a>
+            <a class="klods-card download" href="plural-pride-white-on-transparent.png" download>
+              <span class="download__preview download__preview--dark-checks">
+                <img src="plural-pride-white-on-transparent.png" alt="" />
+              </span>
+              <span class="klods-card__body">
+                <strong>PNG</strong>
+                <span class="klods-muted">White on transparent</span>
+              </span>
+            </a>
+            <a class="klods-card download" href="plural-pride-black-on-white.png" download>
+              <span class="download__preview">
+                <img src="plural-pride-black-on-white.png" alt="" />
+              </span>
+              <span class="klods-card__body">
+                <strong>PNG</strong>
+                <span class="klods-muted">Black on white</span>
+              </span>
+            </a>
+            <a class="klods-card download" href="plural-pride-white-on-black.png" download>
+              <span class="download__preview">
+                <img src="plural-pride-white-on-black.png" alt="" />
+              </span>
+              <span class="klods-card__body">
+                <strong>PNG</strong>
+                <span class="klods-muted">White on black</span>
+              </span>
+            </a>
           </div>
-          <span class="format">SVG</span>
-          <span class="description">Vector (scalable)</span>
-        </a>
-        <a href="plural-pride-black-on-transparent.png" download class="download-link">
-          <div class="preview bg-checkerboard">
-            <img src="plural-pride-black-on-transparent.png" alt="Symbol preview" />
+        </section>
+
+        <section class="klods-section klods-stack klods-stack--gap-4" id="colour">
+          <h2>Make it your colour</h2>
+          <p>Choose a colour, and a background if you want one, then download it or copy the SVG.</p>
+          <div class="klods-card klods-card--elevated">
+            <div class="klods-card__body maker">
+              <div class="maker__preview download__preview--checks" id="maker-preview"></div>
+              <form class="klods-form maker__controls" id="maker">
+                <div class="klods-field">
+                  <label class="klods-label" for="maker-colour">Symbol</label>
+                  <div class="klods-input klods-input--color">
+                    <input type="color" id="maker-colour" value="#7c3aed" />
+                    <output class="klods-color-hex" for="maker-colour"></output>
+                  </div>
+                </div>
+                <div class="klods-field">
+                  <span class="klods-label" id="maker-shape-label">Background</span>
+                  <div class="klods-segmented" role="radiogroup" aria-labelledby="maker-shape-label">
+                    <label class="klods-segmented__option">
+                      <input class="klods-segmented__input" type="radio" name="shape" value="none" checked />None
+                    </label>
+                    <label class="klods-segmented__option">
+                      <input class="klods-segmented__input" type="radio" name="shape" value="circle" />Circle
+                    </label>
+                    <label class="klods-segmented__option">
+                      <input class="klods-segmented__input" type="radio" name="shape" value="square" />Square
+                    </label>
+                  </div>
+                </div>
+                <div class="klods-field" id="maker-background-field" hidden>
+                  <label class="klods-label" for="maker-background">Background colour</label>
+                  <div class="klods-input klods-input--color">
+                    <input type="color" id="maker-background" value="#fde68a" />
+                    <output class="klods-color-hex" for="maker-background"></output>
+                  </div>
+                </div>
+                <div class="klods-cluster klods-cluster--gap-2">
+                  <button class="klods-button klods-button--primary" type="button" id="maker-png">Download PNG</button>
+                  <button class="klods-button" type="button" id="maker-svg">Download SVG</button>
+                  <button class="klods-button" type="button" id="maker-copy">Copy SVG</button>
+                </div>
+              </form>
+            </div>
           </div>
-          <span class="format">PNG</span>
-          <span class="description">Black on transparent</span>
-        </a>
-        <a href="plural-pride-white-on-transparent.png" download class="download-link">
-          <div class="preview bg-checkerboard">
-            <img src="plural-pride-white-on-transparent.png" alt="Symbol preview" />
+        </section>
+
+        <section class="klods-section klods-stack klods-stack--gap-6" id="how-to-use">
+          <h2>How to use it</h2>
+
+          <div class="klods-prose">
+            <h3>On a profile picture or emoji</h3>
+            <p>
+              Most apps and social sites want a PNG. <a href="#colour">Make one in your colour</a>, with a circle or
+              square background, and use that as your picture. A background keeps the symbol visible on both light and
+              dark themes, which a transparent picture doesn’t always manage.
+            </p>
+            <p>
+              For a Discord or Slack emoji, choose no background, and a colour that shows up on light and dark themes
+              alike (a mid-tone, not black or white).
+            </p>
+            <div class="klods-cluster klods-cluster--gap-4 avatars" aria-hidden="true">
+              <span class="avatar" style="--bg: #7c3aed; color: #fff"
+                ><svg class="symbol"><use href="#symbol" /></svg
+              ></span>
+              <span class="avatar" style="--bg: #fde68a; color: #7c2d12"
+                ><svg class="symbol"><use href="#symbol" /></svg
+              ></span>
+              <span class="avatar" style="--bg: #0f766e; color: #ccfbf1"
+                ><svg class="symbol"><use href="#symbol" /></svg
+              ></span>
+              <span class="avatar" style="--bg: #fbcfe8; color: #831843"
+                ><svg class="symbol"><use href="#symbol" /></svg
+              ></span>
+              <span class="avatar" style="--bg: #1e293b; color: #f8fafc"
+                ><svg class="symbol"><use href="#symbol" /></svg
+              ></span>
+            </div>
           </div>
-          <span class="format">PNG</span>
-          <span class="description">White on transparent</span>
-        </a>
-        <a href="plural-pride-black-on-white.png" download class="download-link">
-          <div class="preview bg-white">
-            <img src="plural-pride-black-on-white.png" alt="Symbol preview" />
+
+          <div class="klods-prose">
+            <h3>In a web page</h3>
+            <p>
+              Paste the SVG straight into your HTML. It draws with <code>currentColor</code>, so it takes the colour of
+              the text around it, and you size it with CSS like any other element:
+            </p>
+            <div class="code">
+              <pre
+                class="klods-pre"
+              ><code id="code-inline">&lt;svg class="plural-pride" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="9" role="img" aria-label="Plural pride symbol"&gt;
+  &lt;circle cx="100" cy="65" r="60" /&gt;
+  &lt;circle cx="135" cy="100" r="60" /&gt;
+  &lt;circle cx="100" cy="135" r="60" /&gt;
+  &lt;circle cx="65" cy="100" r="60" /&gt;
+&lt;/svg&gt;</code></pre>
+              <button class="klods-button klods-button--ghost code__copy" type="button" data-copy="code-inline">
+                Copy
+              </button>
+            </div>
+            <div class="code">
+              <pre class="klods-pre"><code id="code-inline-css">.plural-pride {
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+}</code></pre>
+              <button class="klods-button klods-button--ghost code__copy" type="button" data-copy="code-inline-css">
+                Copy
+              </button>
+            </div>
+            <p>
+              At <code>1em</code>, it sits in a line of text like a letter, and matches its colour:
+              <span class="example-line">
+                <svg class="symbol symbol--inline" aria-hidden="true"><use href="#symbol" /></svg> Plural and proud
+              </span>
+            </p>
           </div>
-          <span class="format">PNG</span>
-          <span class="description">Black on white</span>
-        </a>
-        <a href="plural-pride-white-on-black.png" download class="download-link">
-          <div class="preview bg-black">
-            <img src="plural-pride-white-on-black.png" alt="Symbol preview" />
+
+          <div class="klods-prose">
+            <h3>As an image file</h3>
+            <p>
+              In an <code>&lt;img&gt;</code> tag, the SVG can’t see the page’s text colour, so it’s always black. For
+              white, use a white PNG. For any other colour, use the SVG as a CSS mask, and give the element a background
+              colour:
+            </p>
+            <div class="code">
+              <pre class="klods-pre"><code id="code-mask">.plural-pride {
+  display: inline-block;
+  width: 4rem;
+  height: 4rem;
+  background-color: rebeccapurple;
+  mask: url("plural-pride.svg") center / contain no-repeat;
+}</code></pre>
+              <button class="klods-button klods-button--ghost code__copy" type="button" data-copy="code-mask">
+                Copy
+              </button>
+            </div>
+            <div class="klods-cluster klods-cluster--gap-4" aria-hidden="true">
+              <span class="masked" style="background-color: rebeccapurple"></span>
+              <span class="masked" style="background-color: #db2777"></span>
+              <span class="masked" style="background-color: #0d9488"></span>
+              <span class="masked" style="background-color: #ea580c"></span>
+            </div>
           </div>
-          <span class="format">PNG</span>
-          <span class="description">White on black</span>
-        </a>
-      </div>
-    </div>
 
-    <h1 style="margin-top: 80px">SVG Usage</h1>
+          <div class="klods-prose">
+            <h3>As a favicon</h3>
+            <p>
+              A favicon is drawn on its own, so the plain SVG comes out black, and disappears on a dark browser tab. The
+              <a href="favicon.svg" download>favicon SVG</a> has a little stylesheet inside that turns it white when the
+              computer is set to dark mode:
+            </p>
+            <div class="code">
+              <pre
+                class="klods-pre"
+              ><code id="code-favicon">&lt;link rel="icon" type="image/svg+xml" href="favicon.svg" /&gt;</code></pre>
+              <button class="klods-button klods-button--ghost code__copy" type="button" data-copy="code-favicon">
+                Copy
+              </button>
+            </div>
+            <p>This page uses it: look at its tab.</p>
+          </div>
 
-    <div class="container">
-      <!-- Different sizes in black -->
-      <div class="symbol-item">
-        <svg class="small color-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-          <circle cx="100" cy="65" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="135" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="100" cy="135" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="65" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-        </svg>
-        <span>50px - White</span>
-      </div>
+          <div class="klods-prose">
+            <h3>In pride colours</h3>
+            <p>
+              Inside an SVG, a gradient can draw the circles in the colours of a flag. Each circle gets the whole
+              gradient, top to bottom. If you put more than one on a page, give each gradient its own <code>id</code>.
+            </p>
+            <div class="code">
+              <pre
+                class="klods-pre"
+              ><code id="code-gradient">&lt;svg viewBox="0 0 200 200" fill="none" stroke="url(#trans)" stroke-width="9" role="img" aria-label="Plural pride symbol in trans pride colours"&gt;
+  &lt;linearGradient id="trans" x2="0" y2="1"&gt;
+    &lt;stop offset="0%" stop-color="#5bcefa" /&gt;
+    &lt;stop offset="25%" stop-color="#f5a9b8" /&gt;
+    &lt;stop offset="50%" stop-color="#ffffff" /&gt;
+    &lt;stop offset="75%" stop-color="#f5a9b8" /&gt;
+    &lt;stop offset="100%" stop-color="#5bcefa" /&gt;
+  &lt;/linearGradient&gt;
+  &lt;circle cx="100" cy="65" r="60" /&gt;
+  &lt;circle cx="135" cy="100" r="60" /&gt;
+  &lt;circle cx="100" cy="135" r="60" /&gt;
+  &lt;circle cx="65" cy="100" r="60" /&gt;
+&lt;/svg&gt;</code></pre>
+              <button class="klods-button klods-button--ghost code__copy" type="button" data-copy="code-gradient">
+                Copy
+              </button>
+            </div>
+            <div class="klods-grid klods-grid--fit prides">
+              <figure class="pride">
+                <svg class="symbol" aria-hidden="true"><use href="#symbol" stroke="url(#rainbow)" /></svg>
+                <figcaption>Rainbow</figcaption>
+              </figure>
+              <figure class="pride">
+                <svg class="symbol" aria-hidden="true"><use href="#symbol" stroke="url(#trans)" /></svg>
+                <figcaption>Trans</figcaption>
+              </figure>
+              <figure class="pride">
+                <svg class="symbol" aria-hidden="true"><use href="#symbol" stroke="url(#bi)" /></svg>
+                <figcaption>Bi</figcaption>
+              </figure>
+              <figure class="pride">
+                <svg class="symbol" aria-hidden="true"><use href="#symbol" stroke="url(#pan)" /></svg>
+                <figcaption>Pan</figcaption>
+              </figure>
+              <figure class="pride">
+                <svg class="symbol" aria-hidden="true"><use href="#symbol" stroke="url(#ace)" /></svg>
+                <figcaption>Ace</figcaption>
+              </figure>
+              <figure class="pride">
+                <svg class="symbol" aria-hidden="true"><use href="#symbol" stroke="url(#lesbian)" /></svg>
+                <figcaption>Lesbian</figcaption>
+              </figure>
+              <figure class="pride">
+                <svg class="symbol" aria-hidden="true"><use href="#symbol" stroke="url(#nonbinary)" /></svg>
+                <figcaption>Non-binary</figcaption>
+              </figure>
+              <figure class="pride">
+                <svg class="symbol" aria-hidden="true"><use href="#symbol" stroke="url(#genderfluid)" /></svg>
+                <figcaption>Genderfluid</figcaption>
+              </figure>
+            </div>
+          </div>
 
-      <div class="symbol-item">
-        <svg class="medium color-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-          <circle cx="100" cy="65" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="135" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="100" cy="135" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="65" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-        </svg>
-        <span>100px - White</span>
-      </div>
+          <div class="klods-prose">
+            <h3>Small sizes</h3>
+            <p>
+              The lines are 4.5% as wide as the symbol, so below about 24 pixels they’re thinner than a pixel and start
+              to look faint. Small sizes are easiest to see in a strong colour on a contrasting background.
+            </p>
+            <div class="klods-cluster klods-cluster--gap-5 sizes" aria-hidden="true">
+              <figure>
+                <svg class="symbol" width="16" height="16"><use href="#symbol" /></svg>
+                <figcaption>16</figcaption>
+              </figure>
+              <figure>
+                <svg class="symbol" width="24" height="24"><use href="#symbol" /></svg>
+                <figcaption>24</figcaption>
+              </figure>
+              <figure>
+                <svg class="symbol" width="32" height="32"><use href="#symbol" /></svg>
+                <figcaption>32</figcaption>
+              </figure>
+              <figure>
+                <svg class="symbol" width="64" height="64"><use href="#symbol" /></svg>
+                <figcaption>64</figcaption>
+              </figure>
+              <figure>
+                <svg class="symbol" width="128" height="128"><use href="#symbol" /></svg>
+                <figcaption>128</figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+      </main>
 
-      <div class="symbol-item">
-        <svg class="large color-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-          <circle cx="100" cy="65" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="135" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="100" cy="135" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="65" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-        </svg>
-        <span>150px - White</span>
-      </div>
-
-      <div class="symbol-item">
-        <svg class="xlarge color-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-          <circle cx="100" cy="65" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="135" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="100" cy="135" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="65" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-        </svg>
-        <span>200px - White</span>
-      </div>
-
-      <!-- Different colors at medium size -->
-      <div class="symbol-item">
-        <svg class="medium color-blue" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-          <circle cx="100" cy="65" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="135" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="100" cy="135" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="65" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-        </svg>
-        <span>100px - Blue</span>
-      </div>
-
-      <div class="symbol-item">
-        <svg class="medium color-purple" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-          <circle cx="100" cy="65" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="135" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="100" cy="135" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="65" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-        </svg>
-        <span>100px - Purple</span>
-      </div>
-
-      <div class="symbol-item">
-        <svg class="medium color-green" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-          <circle cx="100" cy="65" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="135" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="100" cy="135" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="65" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-        </svg>
-        <span>100px - Green</span>
-      </div>
-
-      <div class="symbol-item">
-        <svg class="medium color-red" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-          <circle cx="100" cy="65" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="135" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="100" cy="135" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="65" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-        </svg>
-        <span>100px - Red</span>
-      </div>
-
-      <div class="symbol-item">
-        <svg class="medium color-orange" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-          <circle cx="100" cy="65" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="135" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="100" cy="135" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="65" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-        </svg>
-        <span>100px - Orange</span>
-      </div>
-
-      <div class="symbol-item">
-        <svg class="medium color-pink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-          <circle cx="100" cy="65" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="135" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="100" cy="135" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="65" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-        </svg>
-        <span>100px - Pink</span>
-      </div>
-
-      <div class="symbol-item">
-        <svg class="medium color-teal" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-          <circle cx="100" cy="65" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="135" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="100" cy="135" r="60" stroke="currentColor" stroke-width="9" />
-          <circle cx="65" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-        </svg>
-        <span>100px - Teal</span>
-      </div>
-    </div>
-
-    <h1 style="margin-top: 80px">Avatar Style</h1>
-
-    <div class="container">
-      <!-- Different sizes with backgrounds -->
-      <div class="symbol-item">
-        <div class="avatar small bg-blue">
-          <svg class="color-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-            <circle cx="100" cy="65" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="135" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="100" cy="135" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="65" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-          </svg>
-        </div>
-        <span>Small - Blue</span>
-      </div>
-
-      <div class="symbol-item">
-        <div class="avatar medium bg-purple">
-          <svg class="color-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-            <circle cx="100" cy="65" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="135" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="100" cy="135" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="65" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-          </svg>
-        </div>
-        <span>Medium - Purple</span>
-      </div>
-
-      <div class="symbol-item">
-        <div class="avatar large bg-green">
-          <svg class="color-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-            <circle cx="100" cy="65" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="135" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="100" cy="135" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="65" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-          </svg>
-        </div>
-        <span>Large - Green</span>
-      </div>
-
-      <div class="symbol-item">
-        <div class="avatar medium bg-red">
-          <svg class="color-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-            <circle cx="100" cy="65" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="135" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="100" cy="135" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="65" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-          </svg>
-        </div>
-        <span>Medium - Red</span>
-      </div>
-
-      <div class="symbol-item">
-        <div class="avatar medium bg-orange">
-          <svg class="color-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-            <circle cx="100" cy="65" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="135" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="100" cy="135" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="65" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-          </svg>
-        </div>
-        <span>Medium - Orange</span>
-      </div>
-
-      <div class="symbol-item">
-        <div class="avatar medium bg-pink">
-          <svg class="color-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-            <circle cx="100" cy="65" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="135" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="100" cy="135" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="65" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-          </svg>
-        </div>
-        <span>Medium - Pink</span>
-      </div>
-
-      <div class="symbol-item">
-        <div class="avatar medium bg-teal">
-          <svg class="color-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-            <circle cx="100" cy="65" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="135" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="100" cy="135" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="65" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-          </svg>
-        </div>
-        <span>Medium - Teal</span>
-      </div>
-
-      <div class="symbol-item">
-        <div class="avatar medium bg-gray">
-          <svg class="color-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-            <circle cx="100" cy="65" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="135" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="100" cy="135" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="65" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-          </svg>
-        </div>
-        <span>Medium - Gray (White)</span>
-      </div>
-
-      <div class="symbol-item">
-        <div class="avatar medium bg-gray">
-          <svg class="color-black" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-            <circle cx="100" cy="65" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="135" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="100" cy="135" r="60" stroke="currentColor" stroke-width="9" />
-            <circle cx="65" cy="100" r="60" stroke="currentColor" stroke-width="9" />
-          </svg>
-        </div>
-        <span>Medium - Gray (Black)</span>
-      </div>
-    </div>
-
-    <h1 style="margin-top: 80px">Experimental Pride Gradients</h1>
-
-    <div class="container">
-      <!-- Rainbow Pride -->
-      <div class="symbol-item">
-        <svg class="medium" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-          <defs>
-            <linearGradient id="rainbow" x1="0%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" style="stop-color: #e40303; stop-opacity: 1" />
-              <stop offset="16.67%" style="stop-color: #ff8c00; stop-opacity: 1" />
-              <stop offset="33.33%" style="stop-color: #ffed00; stop-opacity: 1" />
-              <stop offset="50%" style="stop-color: #008026; stop-opacity: 1" />
-              <stop offset="66.67%" style="stop-color: #24408e; stop-opacity: 1" />
-              <stop offset="83.33%" style="stop-color: #732982; stop-opacity: 1" />
-            </linearGradient>
-          </defs>
-          <circle cx="100" cy="65" r="60" stroke="url(#rainbow)" stroke-width="9" />
-          <circle cx="135" cy="100" r="60" stroke="url(#rainbow)" stroke-width="9" />
-          <circle cx="100" cy="135" r="60" stroke="url(#rainbow)" stroke-width="9" />
-          <circle cx="65" cy="100" r="60" stroke="url(#rainbow)" stroke-width="9" />
-        </svg>
-        <span>Rainbow Pride</span>
-      </div>
-
-      <!-- Trans Pride -->
-      <div class="symbol-item">
-        <svg class="medium" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-          <defs>
-            <linearGradient id="trans" x1="0%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" style="stop-color: #5bcefa; stop-opacity: 1" />
-              <stop offset="25%" style="stop-color: #f5a9b8; stop-opacity: 1" />
-              <stop offset="50%" style="stop-color: #ffffff; stop-opacity: 1" />
-              <stop offset="75%" style="stop-color: #f5a9b8; stop-opacity: 1" />
-              <stop offset="100%" style="stop-color: #5bcefa; stop-opacity: 1" />
-            </linearGradient>
-          </defs>
-          <circle cx="100" cy="65" r="60" stroke="url(#trans)" stroke-width="9" />
-          <circle cx="135" cy="100" r="60" stroke="url(#trans)" stroke-width="9" />
-          <circle cx="100" cy="135" r="60" stroke="url(#trans)" stroke-width="9" />
-          <circle cx="65" cy="100" r="60" stroke="url(#trans)" stroke-width="9" />
-        </svg>
-        <span>Trans Pride</span>
-      </div>
-
-      <!-- Bi Pride -->
-      <div class="symbol-item">
-        <svg class="medium" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-          <defs>
-            <linearGradient id="bi" x1="0%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" style="stop-color: #d60270; stop-opacity: 1" />
-              <stop offset="40%" style="stop-color: #9b4f96; stop-opacity: 1" />
-              <stop offset="60%" style="stop-color: #9b4f96; stop-opacity: 1" />
-              <stop offset="100%" style="stop-color: #0038a8; stop-opacity: 1" />
-            </linearGradient>
-          </defs>
-          <circle cx="100" cy="65" r="60" stroke="url(#bi)" stroke-width="9" />
-          <circle cx="135" cy="100" r="60" stroke="url(#bi)" stroke-width="9" />
-          <circle cx="100" cy="135" r="60" stroke="url(#bi)" stroke-width="9" />
-          <circle cx="65" cy="100" r="60" stroke="url(#bi)" stroke-width="9" />
-        </svg>
-        <span>Bi Pride</span>
-      </div>
-
-      <!-- Pan Pride -->
-      <div class="symbol-item">
-        <svg class="medium" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-          <defs>
-            <linearGradient id="pan" x1="0%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" style="stop-color: #ff218c; stop-opacity: 1" />
-              <stop offset="33.33%" style="stop-color: #ffd800; stop-opacity: 1" />
-              <stop offset="66.67%" style="stop-color: #21b1ff; stop-opacity: 1" />
-            </linearGradient>
-          </defs>
-          <circle cx="100" cy="65" r="60" stroke="url(#pan)" stroke-width="9" />
-          <circle cx="135" cy="100" r="60" stroke="url(#pan)" stroke-width="9" />
-          <circle cx="100" cy="135" r="60" stroke="url(#pan)" stroke-width="9" />
-          <circle cx="65" cy="100" r="60" stroke="url(#pan)" stroke-width="9" />
-        </svg>
-        <span>Pan Pride</span>
-      </div>
-
-      <!-- Ace Pride -->
-      <div class="symbol-item">
-        <svg class="medium" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-          <defs>
-            <linearGradient id="ace" x1="0%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" style="stop-color: #000000; stop-opacity: 1" />
-              <stop offset="25%" style="stop-color: #a3a3a3; stop-opacity: 1" />
-              <stop offset="50%" style="stop-color: #ffffff; stop-opacity: 1" />
-              <stop offset="75%" style="stop-color: #800080; stop-opacity: 1" />
-            </linearGradient>
-          </defs>
-          <circle cx="100" cy="65" r="60" stroke="url(#ace)" stroke-width="9" />
-          <circle cx="135" cy="100" r="60" stroke="url(#ace)" stroke-width="9" />
-          <circle cx="100" cy="135" r="60" stroke="url(#ace)" stroke-width="9" />
-          <circle cx="65" cy="100" r="60" stroke="url(#ace)" stroke-width="9" />
-        </svg>
-        <span>Ace Pride</span>
-      </div>
-
-      <!-- Lesbian Pride -->
-      <div class="symbol-item">
-        <svg class="medium" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-          <defs>
-            <linearGradient id="lesbian" x1="0%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" style="stop-color: #d62900; stop-opacity: 1" />
-              <stop offset="20%" style="stop-color: #ff9b55; stop-opacity: 1" />
-              <stop offset="40%" style="stop-color: #ffffff; stop-opacity: 1" />
-              <stop offset="60%" style="stop-color: #d461a6; stop-opacity: 1" />
-              <stop offset="80%" style="stop-color: #a50062; stop-opacity: 1" />
-            </linearGradient>
-          </defs>
-          <circle cx="100" cy="65" r="60" stroke="url(#lesbian)" stroke-width="9" />
-          <circle cx="135" cy="100" r="60" stroke="url(#lesbian)" stroke-width="9" />
-          <circle cx="100" cy="135" r="60" stroke="url(#lesbian)" stroke-width="9" />
-          <circle cx="65" cy="100" r="60" stroke="url(#lesbian)" stroke-width="9" />
-        </svg>
-        <span>Lesbian Pride</span>
-      </div>
-
-      <!-- Non-binary Pride -->
-      <div class="symbol-item">
-        <svg class="medium" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-          <defs>
-            <linearGradient id="nonbinary" x1="0%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" style="stop-color: #fcf434; stop-opacity: 1" />
-              <stop offset="25%" style="stop-color: #ffffff; stop-opacity: 1" />
-              <stop offset="50%" style="stop-color: #9c59d1; stop-opacity: 1" />
-              <stop offset="75%" style="stop-color: #2c2c2c; stop-opacity: 1" />
-            </linearGradient>
-          </defs>
-          <circle cx="100" cy="65" r="60" stroke="url(#nonbinary)" stroke-width="9" />
-          <circle cx="135" cy="100" r="60" stroke="url(#nonbinary)" stroke-width="9" />
-          <circle cx="100" cy="135" r="60" stroke="url(#nonbinary)" stroke-width="9" />
-          <circle cx="65" cy="100" r="60" stroke="url(#nonbinary)" stroke-width="9" />
-        </svg>
-        <span>Non-binary Pride</span>
-      </div>
-
-      <!-- Genderfluid Pride -->
-      <div class="symbol-item">
-        <svg class="medium" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-          <defs>
-            <linearGradient id="genderfluid" x1="0%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" style="stop-color: #ff76a4; stop-opacity: 1" />
-              <stop offset="20%" style="stop-color: #ffffff; stop-opacity: 1" />
-              <stop offset="40%" style="stop-color: #c011d7; stop-opacity: 1" />
-              <stop offset="60%" style="stop-color: #000000; stop-opacity: 1" />
-              <stop offset="80%" style="stop-color: #2f3cbe; stop-opacity: 1" />
-            </linearGradient>
-          </defs>
-          <circle cx="100" cy="65" r="60" stroke="url(#genderfluid)" stroke-width="9" />
-          <circle cx="135" cy="100" r="60" stroke="url(#genderfluid)" stroke-width="9" />
-          <circle cx="100" cy="135" r="60" stroke="url(#genderfluid)" stroke-width="9" />
-          <circle cx="65" cy="100" r="60" stroke="url(#genderfluid)" stroke-width="9" />
-        </svg>
-        <span>Genderfluid Pride</span>
-      </div>
+      <footer class="klods-footer klods-text-center">
+        <p>
+          The symbol is free for all. This page is on
+          <a href="https://github.com/druewilding/plural-pride">GitHub</a>.
+        </p>
+      </footer>
     </div>
   </body>
 </html>
