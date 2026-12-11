@@ -26,3 +26,7 @@ npm run package:lint
 ```
 
 `npm run lint` and `npm run format` fix what they can.
+
+## Releases
+
+[release-please](https://github.com/googleapis/release-please) makes releases from conventional commits, and each release deploys itself to GitHub Pages. Merging to main deploys nothing until there's a release. The workflows are shared, from [druewilding/workflows](https://github.com/druewilding/workflows).
