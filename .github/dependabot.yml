@@ -1,0 +1,25 @@
+# Opens pull requests when the workflows' actions have new versions. The dev
+# tools only get pull requests here for security fixes: their ordinary updates
+# come from Update please once a month. They use chore(deps) commits, which
+# release-please doesn't release.
+version: 2
+updates:
+  # Dev tools: the ESLint config, serve. A limit of 0 turns off version
+  # updates but keeps security updates (Settings → Advanced Security →
+  # Dependabot security updates).
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    commit-message:
+      prefix: chore
+      include: scope
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    commit-message:
+      prefix: chore
+      include: scope
